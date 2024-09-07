@@ -4,7 +4,7 @@
 
 **Space Era** is an front-end concept website that simulates the experience of booking intergalactic trips. 
 
-![App Screenshot](./screenshots/home_view.png)
+![App Screenshot](./screenshots/home.gif)
 
 ## Demo
 
